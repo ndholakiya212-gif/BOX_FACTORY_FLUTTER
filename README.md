@@ -1,18 +1,18 @@
 # BOX_FACTORY_FLUTTER
 
-A partial Flutter UI prototype for the customer-facing part of a box factory
-app.
+A partial Flutter UI prototype for a box factory app.
 
 ## Included in this repository
 
-This snapshot contains the customer login and registration screens, customer
-dashboard, product catalog, and order-entry screen, together with the shared
-theme and Flutter web bootstrap. Employee, manufacturing, inventory, and
-administration screens from the full local project are not included. Native
-platform runner projects are also not included.
+The customer flow includes login and registration, dashboard, product catalog,
+and order entry. The repository also contains standalone employee management,
+add employee, customer management, invoice preview, and reports screens,
+together with the shared theme and Flutter web bootstrap.
 
-Authentication and order submission are UI-only; no backend or database is
-connected.
+The management and reporting screens are UI previews and are not connected to a
+backend or reachable from the customer flow. Authentication, registration, and
+order submission are also UI-only. Native platform runner projects are not
+included.
 
 ## Requirements and setup
 
